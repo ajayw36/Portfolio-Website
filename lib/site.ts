@@ -41,12 +41,18 @@ export const education = [
     title: "University of Michigan",
     org: "B.S. Honors Mathematics & Computer Science · Ann Arbor, MI",
     detail: "",
-    period: "Graduating May 2028",
+    period: "Graduating May 2029",
     logo: "/photos/logo-umich.png",
   },
 ] as const;
 
 export const experience = [
+  {
+    title: "Software Engineering Intern",
+    org: "MongoDB · New York, NY",
+    detail: "Incoming intern working on MongoDB's database technologies and infrastructure.",
+    period: "Summer 2027",
+  },
   {
     title: "Founding Engineer",
     org: "Terum · San Francisco, CA",
