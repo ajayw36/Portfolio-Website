@@ -52,6 +52,7 @@ export const experience = [
     org: "MongoDB · New York, NY",
     detail: "Incoming intern working on MongoDB's database technologies and infrastructure.",
     period: "Summer 2027",
+    logo: "/photos/logo-mongodb.svg",
   },
   {
     title: "Founding Engineer",
@@ -66,14 +67,6 @@ export const experience = [
     detail: "Benchmarked Blitzy's AI coding agent on SWE-bench Pro and developed internal evaluation frameworks.",
     period: "May 2026 – Aug. 2026",
     logo: "/photos/logo-blitzy.png",
-  },
-  {
-    title: "Research Assistant",
-    org: "Thurber Lab, U-M Chemical Engineering · Ann Arbor, MI",
-    detail:
-      "ADC cancer-therapeutics research with C++ simulations and Python data pipelines.",
-    period: "May 2026 – Aug. 2026",
-    logo: "/photos/logo-umich.png",
   },
   {
     title: "Investment Analyst Intern",
